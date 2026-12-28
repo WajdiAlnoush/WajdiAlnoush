@@ -26,10 +26,10 @@ I am a researcher working at the intersection of chemical engineering, materials
   - Automation for R&D workflows.
   - AI/ML for materials science and chemistry.
 
-## Side Projects 
+<!-- ## Side Projects 
   - 🔭 P1 ...
   - 🔭 P2 ...
-  - 🔭 P3 ...
+  - 🔭 P3 ... -->
     
 ## Skills & Tools
 <h4 align="left">I code and analyze data using:</h3>
